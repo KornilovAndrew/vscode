@@ -1288,7 +1288,7 @@ export class ChatViewPane extends ViewPane implements IViewWelcomeDelegate {
 				dndContainer: parent,
 			},
 			{
-				listForeground: SIDE_BAR_FOREGROUND,
+				listForeground: locationBasedColors.foreground && this.themeService.getColorTheme().getColor(locationBasedColors.foreground) ? locationBasedColors.foreground : SIDE_BAR_FOREGROUND,
 				listBackground: locationBasedColors.background,
 				listShadow: locationBasedColors.listOverrideStyles.treeStickyScrollShadow,
 				overlayBackground: locationBasedColors.overlayBackground,
